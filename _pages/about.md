@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am Yuchen. I am currently a PhD student in the Research Training Group ["Neuroexplicit Models"](https://www.neuroexplicit.org/) at [Saarland University](https://www.uni-saarland.de/en/home.html), supervised by [Prof. Dr. Alexander Koller](https://www.coli.uni-saarland.de/~koller/). 
+I am currently a PhD student in the Research Training Group ["Neuroexplicit Models"](https://www.neuroexplicit.org/) at [Saarland University](https://www.uni-saarland.de/en/home.html), supervised by [Prof. Dr. Alexander Koller](https://www.coli.uni-saarland.de/~koller/). 
 
 Previously, I obtained a Master’s degree in Computational Linguistics from the [Institute for Information and Language Processing (CIS)](https://www.cis.uni-muenchen.de/) at [Ludwig Maximilian University of Munich (LMU Munich)](https://www.lmu.de/en/) and a Bachelor’s degree in Law from [Peking University](https://english.pku.edu.cn/) Law School. 
 
