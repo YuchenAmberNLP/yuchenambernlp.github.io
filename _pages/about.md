@@ -50,7 +50,7 @@ My research interests include **faithful, verifiable and efficient logical reaso
 
 [//]: # (</div>)
 
-# 📖 Educations
+# 📖 Education
 - *09.2025 - Present*, **PhD student** at **Saarland University**, Germany
 - *10.2023 - 08.2025*, **Master of Science in Computational Linguistics, Minor in Computer Science**, at **LMU Munich**, Germany
 - *02.2024 - 06.2024*, **Postgraduate Exchange Program in Information Technology**, at **University of Melbourne**, Australia
