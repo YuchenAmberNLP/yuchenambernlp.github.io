@@ -17,13 +17,13 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently a PhD student in the Research Training Group ["Neuroexplicit Models"](https://www.neuroexplicit.org/) at [Saarland University](https://www.uni-saarland.de/en/home.html), supervised by [Prof. Dr. Alexander Koller](https://www.coli.uni-saarland.de/~koller/). 
+I am currently a PhD student in the Research Training Group ["Neuroexplicit Models"](https://www.neuroexplicit.org/) at [Saarland University](https://www.uni-saarland.de/en/home.html), supervised by [Prof. Dr. Alexander Koller](https://www.coli.uni-saarland.de/~koller/) and co-supervised by [Prof. Dr. Vera Demberg](https://www.uni-saarland.de/lehrstuhl/demberg.html). 
 
 Previously, I obtained a Master’s degree in Computational Linguistics from the [Institute for Information and Language Processing (CIS)](https://www.cis.uni-muenchen.de/) at [Ludwig Maximilian University of Munich (LMU Munich)](https://www.lmu.de/en/) and a Bachelor’s degree in Law from [Peking University](https://english.pku.edu.cn/) Law School. 
 
 From June to August 2024, I worked as a research assistant at the [XLANG Lab](https://www.xlang.ai/) at the University of Hong Kong, focusing on VLM agents and their applications in executable, real-world computer environments. From October 2024 to July 2025, I was a student assistant at the [MaiNLP Lab](https://mainlp.github.io/) at LMU Munich.    
 
-My research interests include **faithful, verifiable and efficient logical reasoning and planning, as well as their applications in high-stakes domains**.
+My research interests lie in **reasoning in large language models**, with a focus on **post-training for length generalization, CoT faithfulness, actionable interpretability, and neuro-symbolic reasoning**.
 
 
 # 🔥 News
@@ -36,6 +36,9 @@ My research interests include **faithful, verifiable and efficient logical reaso
 [//]: # (<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024 Spotlight</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>)
 
 [//]: # (<div class='paper-box-text' markdown="1">)
+- EACL 2027: **LogicBridge: Bridging Hidden Premise Gaps in Logical Reasoning via Neuro-Symbolic Abduction**, ***Yuchen Mao**, Alexander Koller*
+- EMNLP 2026: [**STEEREVAL: Inference-time Interventions Strengthen Multilingual Generalization in Neural Summarization Metrics**](https://aclanthology.org/2026.emnlp-main.2486/), *Silvia Casola, Ryan Soh-Eun Shim, Felicia Körner, **Yuchen Mao**, Barbara Plank*
+- ICLR 2026: [**VideoAgentTrek: Computer-Use Pretraining from Unlabeled Videos**](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c78b7a0016da6bf5be2a0691c17943ee-Abstract-Conference.html), *Dunjie Lu, Yiheng Xu, Junli Wang, Haoyuan Wu, Xinyuan Wang, Zekun Wang, Junlin Yang, Hongjin Su, Jixuan Chen, Junda Chen, **Yuchen Mao**, Jingren Zhou, Junyang Lin, Binyuan Hui, Tao Yu*
 - EMNLP 2025 Multilingual Representation Learning Workshop: [**Relevant for the Right Reasons? Investigating Lexical Biases in Zero-Shot and Instruction-Tuned Rerankers**](https://aclanthology.org/2025.mrl-main.31/), ***Yuchen Mao**, Barbara Plank, Robert Litschko*
 - ICLR 2025 Spotlight: [**AgentTrek: Agent Trajectory Synthesis via Guiding Replay with Web Tutorials**](https://arxiv.org/abs/2412.09605), *Yiheng Xu, Dunjie Lu, Zhennan Shen, Junli Wang, Zekun Wang, **Yuchen Mao**, Caiming Xiong, Tao Yu*
 - NeurIPS 2024 Spotlight: [**Spider2-V: How Far Are Multimodal Agents From Automating Data Science and Engineering Workflows?**](https://arxiv.org/abs/2407.10956), *Ruisheng Cao, Fangyu Lei, Haoyuan Wu, Jixuan Chen, Yeqiao Fu, Hongcheng Gao, Xinzhuang Xiong, Hanchong Zhang, **Yuchen Mao**, Wenjing Hu, Tianbao Xie, Hongshen Xu, Danyang Zhang, Sida Wang, Ruoxi Sun, Pengcheng Yin, Caiming Xiong, Ansong Ni, Qian Liu, Victor Zhong, Lu Chen, Kai Yu, Tao Yu*
